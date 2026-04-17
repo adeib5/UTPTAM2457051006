@@ -56,7 +56,6 @@ fun MusicApp() {
             .padding(top = 48.dp, start = 16.dp, end = 16.dp, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(24.dp)
     ) {
-        // Horizontal list of songs
         item {
             LazyRow(
                 horizontalArrangement = Arrangement.spacedBy(16.dp)
@@ -67,12 +66,10 @@ fun MusicApp() {
             }
         }
 
-        // Promotional card
         item {
             ProfilePromoCard()
         }
 
-        // Playlist sections
         item {
             PlaylistSection(
                 title = "outcry",
